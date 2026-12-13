@@ -9,7 +9,9 @@ A portable collection of AI agent skills for creative and productivity workflows
 | [ai-image-midjourney-prompt-eng](ai-image-midjourney-prompt-eng/) | Craft precise, production-ready Midjourney prompts with optimal parameters |
 | [ai-image-prompting](ai-image-prompting/) | Tool-agnostic AI image generation for product managers |
 | [markdown-to-pdf](markdown-to-pdf/) | Generate print-quality PDFs from Markdown — standard or branded with design tokens |
-| [pdf-to-markdown](pdf-to-markdown/) | Convert scanned or image-based PDFs to clean Markdown via OCR |
+| [to-markdown](to-markdown/) | Convert documents and structured files to Markdown with Microsoft MarkItDown, with local OCR fallback for scans |
+| [pdf-to-markdown](pdf-to-markdown/) | Compatibility alias for PDF conversions with `to-markdown` |
+| [repo-reorient](repo-reorient/) | Check the working tree, branch and remote before resuming repository work |
 | [video-transcription](video-transcription/) | Download and transcribe video/audio using Whisper, Groq, or AssemblyAI |
 | [web-animations](web-animations/) | Design and build web animations — scroll effects, micro-interactions, motion graphics |
 | [writing-styles](writing-styles/) | Adapt writing tone and style for technical, user-friendly, or internal audiences |
@@ -26,6 +28,12 @@ Each `SKILL.md` includes:
 - **Tone** — voice and style
 
 Supporting files (references, style guides, scripts) sit alongside `SKILL.md` in the same folder.
+
+## Conversion direction
+
+- `to-markdown` is the canonical route for supported files → Markdown.
+- `pdf-to-markdown` is retained only so older invocations continue to work.
+- `markdown-to-pdf` remains the separate reverse workflow for Markdown → PDF.
 
 ## Usage
 
